@@ -41,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/harshkr0011/PEP-Class/tree/master/0149-max-points-on-a-line) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/harshkr0011/PEP-Class/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
